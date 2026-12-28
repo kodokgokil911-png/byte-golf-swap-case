@@ -1,5 +1,3 @@
-import fs from "fs";
-const input = process.env.MAKEFUN_INPUT_DIR || "/input";
-const output = process.env.MAKEFUN_OUTPUT_DIR || "/output";
-const name = fs.readdirSync(input)[0];
-fs.writeFileSync(output + "/" + name.replace(".in", ".out"), fs.readFileSync(input + "/" + name, "utf8").replace(/[a-z]/gi, (letter) => String.fromCharCode(letter.charCodeAt(0) ^ 32)));
+import fs from"fs";
+const e=process.env,i=e.MAKEFUN_INPUT_DIR||"/input",o=e.MAKEFUN_OUTPUT_DIR||"/output",n=fs.readdirSync(i)[0];
+fs.writeFileSync(o+"/"+n.replace(".in",".out"),fs.readFileSync(i+"/"+n,"utf8").replace(/[a-z]/gi,(c)=>String.fromCharCode(c.charCodeAt(0)^32)));
